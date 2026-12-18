@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-StripeProviderServiceApplication<com.hulkhiretech.payments-stripe-provider-service>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.hulkhiretech.payments.StripeProviderServiceApplication",
+            "projectName": "com.hulkhiretech.payments-stripe-provider-service",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
