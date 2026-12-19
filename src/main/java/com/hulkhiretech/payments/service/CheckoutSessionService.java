@@ -4,5 +4,5 @@ import com.hulkhiretech.payments.pojo.CheckoutSessionRequest;
 
 public interface CheckoutSessionService {
 
-    CheckoutSessionRequest createCheckoutSession(CheckoutSessionRequest request);
+    String createCheckoutSession(CheckoutSessionRequest request);
 }
