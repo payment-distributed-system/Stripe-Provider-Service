@@ -5,6 +5,7 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RestController;
 
 import com.hulkhiretech.payments.pojo.CheckoutSessionRequest;
+import com.hulkhiretech.payments.pojo.CheckoutSessionRes;
 import com.hulkhiretech.payments.service.CheckoutSessionService;
 
 import lombok.RequiredArgsConstructor;
@@ -18,7 +19,7 @@ public class CheckoutSessionController {
     private final CheckoutSessionService checkoutSessionService;
 
     @PostMapping(path = "v1/checkout/sessions")
-    public String createCheckoutSession(@RequestBody CheckoutSessionRequest request) {
+    public CheckoutSessionRes createCheckoutSession(@RequestBody CheckoutSessionRequest request) {
         log.info("Received checkout session request");
         return checkoutSessionService.createCheckoutSession(request);
     }
