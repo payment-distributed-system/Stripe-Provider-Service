@@ -29,6 +29,8 @@ public class StripeClient {
             request.setHeaders(headers);
         }
         headers.setBasicAuth(stripeApiKey, "");
+        log.info("Sending request with headers: {}", headers);
+
         return httpServiceEngine.makeHttpCall(request);
     }
 }

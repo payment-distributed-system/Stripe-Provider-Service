@@ -21,6 +21,10 @@ public class CheckoutSessionController {
     @PostMapping(path = "v1/checkout/sessions")
     public CheckoutSessionRes createCheckoutSession(@RequestBody CheckoutSessionRequest request) {
         log.info("Received checkout session request");
-        return checkoutSessionService.createCheckoutSession(request);
+
+        CheckoutSessionRes response=checkoutSessionService.createCheckoutSession(request);
+        log.info("Returning checkout session response: {}", response);
+        
+        return response;
     }
 }

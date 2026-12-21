@@ -1,4 +1,4 @@
-package com.hulkhiretech.payments.pojo;
+package com.hulkhiretech.payments.stripe;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import com.fasterxml.jackson.annotation.JsonProperty;

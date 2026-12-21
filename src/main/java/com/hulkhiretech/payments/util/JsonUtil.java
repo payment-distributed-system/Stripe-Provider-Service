@@ -20,4 +20,8 @@ public class JsonUtil {
             throw new IllegalStateException("Failed to parse JSON response", e);
         }
     }
+
+    public <T> T convertJsonToObject(String json, Class<T> targetType) {
+        return fromJson(json, targetType);
+    }
 }
