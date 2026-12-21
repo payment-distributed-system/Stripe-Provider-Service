@@ -14,4 +14,7 @@ public class StripeCheckoutSession {
 
     @JsonProperty("ui_mode")
     private String uiMode;
+
+    @JsonProperty("payment_status")
+    private String paymentStatus;
 }
