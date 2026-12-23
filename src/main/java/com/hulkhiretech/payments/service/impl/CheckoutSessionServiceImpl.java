@@ -37,7 +37,7 @@ public class CheckoutSessionServiceImpl implements CheckoutSessionService {
 
         CheckoutSessionRes checkoutSessionRes = new CheckoutSessionRes();
         checkoutSessionRes.setProviderReference(checkoutSessionResponse.getId());
-        checkoutSessionRes.setHostedUrl(checkoutSessionResponse.getUrl());
+        checkoutSessionRes.setHostedPageUrl(checkoutSessionResponse.getUrl());
         log.info("Returning checkout session response: {}", checkoutSessionRes);
 
         return checkoutSessionRes;

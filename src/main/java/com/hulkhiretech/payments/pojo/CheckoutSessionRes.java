@@ -6,5 +6,5 @@ import lombok.Data;
 public class CheckoutSessionRes {
 
     private String providerReference;
-    private String hostedUrl;
+    private String hostedPageUrl;
 }
