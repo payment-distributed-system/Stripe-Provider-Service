@@ -18,7 +18,7 @@ public class StripeClient {
 
     private final HttpServiceEngine httpServiceEngine;
 
-    @Value("${stripe.api-key}")
+    @Value("${stripe.api.key}")
     private String stripeApiKey;
 
     public ResponseEntity<String> makeHttpCall(HttpRequest request) {
