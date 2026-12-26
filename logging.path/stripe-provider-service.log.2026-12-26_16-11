@@ -1,0 +1,394 @@
+[INFO ] 2026-12-26 16:11:39.369 [restartedMain] [] [] [stripe-provider-service] com.hulkhiretech.payments.StripeProviderServiceApplication - Starting StripeProviderServiceApplication using Java 24.0.1 with PID 4780 (E:\payment-integration-system\repo\stripe-provider-service\target\classes started by mskar in E:\payment-integration-system\repo\stripe-provider-service)
+[DEBUG] 2026-12-26 16:11:39.377 [restartedMain] [] [] [stripe-provider-service] com.hulkhiretech.payments.StripeProviderServiceApplication - Running with Spring Boot v3.4.2, Spring v6.2.2
+[INFO ] 2026-12-26 16:11:39.378 [restartedMain] [] [] [stripe-provider-service] com.hulkhiretech.payments.StripeProviderServiceApplication - The following 1 profile is active: "local"
+[INFO ] 2026-12-26 16:11:39.549 [restartedMain] [] [] [stripe-provider-service] org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+[INFO ] 2026-12-26 16:11:39.550 [restartedMain] [] [] [stripe-provider-service] org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+[INFO ] 2026-12-26 16:11:43.289 [restartedMain] [] [] [stripe-provider-service] org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8083 (http)
+[INFO ] 2026-12-26 16:11:43.317 [restartedMain] [] [] [stripe-provider-service] org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8083"]
+[INFO ] 2026-12-26 16:11:43.320 [restartedMain] [] [] [stripe-provider-service] org.apache.catalina.core.StandardService - Starting service [Tomcat]
+[INFO ] 2026-12-26 16:11:43.321 [restartedMain] [] [] [stripe-provider-service] org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.34]
+[INFO ] 2026-12-26 16:11:43.494 [restartedMain] [] [] [stripe-provider-service] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+[INFO ] 2026-12-26 16:11:43.495 [restartedMain] [] [] [stripe-provider-service] org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3943 ms
+[INFO ] 2026-12-26 16:11:45.027 [restartedMain] [] [] [stripe-provider-service] org.springframework.validation.beanvalidation.OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+[INFO ] 2026-12-26 16:11:46.322 [restartedMain] [] [] [stripe-provider-service] org.springframework.boot.devtools.autoconfigure.OptionalLiveReloadServer - LiveReload server is running on port 35729
+[INFO ] 2026-12-26 16:11:46.352 [restartedMain] [] [] [stripe-provider-service] org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+[INFO ] 2026-12-26 16:11:46.485 [restartedMain] [] [] [stripe-provider-service] org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8083"]
+[INFO ] 2026-12-26 16:11:46.519 [restartedMain] [] [] [stripe-provider-service] org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8083 (http) with context path '/'
+[INFO ] 2026-12-26 16:11:46.559 [restartedMain] [] [] [stripe-provider-service] com.hulkhiretech.payments.StripeProviderServiceApplication - Started StripeProviderServiceApplication in 8.594 seconds (process running for 10.312)
+[INFO ] 2026-12-26 16:11:47.519 [http-nio-8083-exec-1] [] [] [stripe-provider-service] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+[INFO ] 2026-12-26 16:11:47.520 [http-nio-8083-exec-1] [] [] [stripe-provider-service] org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+[INFO ] 2026-12-26 16:11:47.524 [http-nio-8083-exec-1] [] [] [stripe-provider-service] org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+[INFO ] 2026-12-26 16:11:47.919 [http-nio-8083-exec-1] [6b2f99eb07f76a376de7728fb3283b12] [bc2d709ed537b32f] [stripe-provider-service] com.hulkhiretech.payments.controller.CheckoutSessionController - Received checkout session request
+[INFO ] 2026-12-26 16:11:47.920 [http-nio-8083-exec-1] [6b2f99eb07f76a376de7728fb3283b12] [bc2d709ed537b32f] [stripe-provider-service] com.hulkhiretech.payments.service.impl.CheckoutSessionServiceImpl - Creating checkout session for request: CheckoutSessionRequest(cancelUrl=https://example.com/payment/cancel, successUrl=https://example.com/payment/success, lineItems=[CheckoutSessionRequest.LineItem(quantity=1, currency=EUR, productName=Iphone, unitAmount=79999), CheckoutSessionRequest.LineItem(quantity=1, currency=EUR, productName=Wireless mouse, unitAmount=4999)])
+[INFO ] 2026-12-26 16:11:47.933 [http-nio-8083-exec-1] [6b2f99eb07f76a376de7728fb3283b12] [bc2d709ed537b32f] [stripe-provider-service] com.hulkhiretech.payments.service.impl.helper.CheckoutSessionHelper - CheckoutSessionHelper: Preparing HTTP request for checkout session creation with request: CheckoutSessionRequest(cancelUrl=https://example.com/payment/cancel, successUrl=https://example.com/payment/success, lineItems=[CheckoutSessionRequest.LineItem(quantity=1, currency=EUR, productName=Iphone, unitAmount=79999), CheckoutSessionRequest.LineItem(quantity=1, currency=EUR, productName=Wireless mouse, unitAmount=4999)])
+[INFO ] 2026-12-26 16:11:47.935 [http-nio-8083-exec-1] [6b2f99eb07f76a376de7728fb3283b12] [bc2d709ed537b32f] [stripe-provider-service] com.hulkhiretech.payments.service.impl.helper.CheckoutSessionHelper - CheckoutSessionHelper: HTTP request prepared: HttpRequest(url=https://api.stripe.com/v1/checkout/sessions, method=POST, headers=[Content-Type:"application/x-www-form-urlencoded"], body={mode=[payment], cancel_url=[https://example.com/payment/cancel], success_url=[https://example.com/payment/success], line_items[0][quantity]=[1], line_items[0][price_data][currency]=[EUR], line_items[0][price_data][product_data][name]=[Iphone], line_items[0][price_data][unit_amount]=[79999], line_items[1][quantity]=[1], line_items[1][price_data][currency]=[EUR], line_items[1][price_data][product_data][name]=[Wireless mouse], line_items[1][price_data][unit_amount]=[4999]})
+[INFO ] 2026-12-26 16:11:47.940 [http-nio-8083-exec-1] [6b2f99eb07f76a376de7728fb3283b12] [bc2d709ed537b32f] [stripe-provider-service] com.hulkhiretech.payments.service.impl.CheckoutSessionServiceImpl - Sending request to Stripe: HttpRequest(url=https://api.stripe.com/v1/checkout/sessions, method=POST, headers=[Content-Type:"application/x-www-form-urlencoded"], body={mode=[payment], cancel_url=[https://example.com/payment/cancel], success_url=[https://example.com/payment/success], line_items[0][quantity]=[1], line_items[0][price_data][currency]=[EUR], line_items[0][price_data][product_data][name]=[Iphone], line_items[0][price_data][unit_amount]=[79999], line_items[1][quantity]=[1], line_items[1][price_data][currency]=[EUR], line_items[1][price_data][product_data][name]=[Wireless mouse], line_items[1][price_data][unit_amount]=[4999]})
+[INFO ] 2026-12-26 16:11:47.940 [http-nio-8083-exec-1] [6b2f99eb07f76a376de7728fb3283b12] [bc2d709ed537b32f] [stripe-provider-service] com.hulkhiretech.payments.client.StripeClient - Sending HTTP request through the Stripe client
+[INFO ] 2026-12-26 16:11:47.945 [http-nio-8083-exec-1] [6b2f99eb07f76a376de7728fb3283b12] [bc2d709ed537b32f] [stripe-provider-service] com.hulkhiretech.payments.client.StripeClient - Sending request with headers: [Content-Type:"application/x-www-form-urlencoded", Authorization:"Basic c2tfdGVzdF81MVVRUWRsUHcxeUJ0SWo5cFVnY3REWXVVMHJwS2FSbmZ0Z2thMjRVSnQ3MVpVbG4zanZhdHZxbFRJR3p2MGFtQ0JqV1lDYWdjVHFoQXZmU2lHMjFyelRGUDAwdGw3bnRXbXo6"]
+[INFO ] 2026-12-26 16:11:47.945 [http-nio-8083-exec-1] [6b2f99eb07f76a376de7728fb3283b12] [bc2d709ed537b32f] [stripe-provider-service] com.hulkhiretech.payments.http.HttpServiceEngine - Received HTTP request in HttpServiceEngine: POST https://api.stripe.com/v1/checkout/sessions
+[INFO ] 2026-12-26 16:11:49.461 [http-nio-8083-exec-1] [6b2f99eb07f76a376de7728fb3283b12] [bc2d709ed537b32f] [stripe-provider-service] com.hulkhiretech.payments.http.HttpServiceEngine - HttpServiceEngine: HTTP call completed with status 200 OK
+[INFO ] 2026-12-26 16:11:49.461 [http-nio-8083-exec-1] [6b2f99eb07f76a376de7728fb3283b12] [bc2d709ed537b32f] [stripe-provider-service] com.hulkhiretech.payments.service.impl.CheckoutSessionServiceImpl - Received response from Stripe: <200 OK OK,{
+  "id": "cs_test_b0M08N1J9M1i25Zx0kgqvmjf7K6gamSqYogep8JewuTm5tt9hlim599Wbs",
+  "object": "checkout.session",
+  "adaptive_pricing": {
+    "enabled": true
+  },
+  "after_expiration": null,
+  "allow_promotion_codes": null,
+  "allowed_payment_method_types": null,
+  "amount_subtotal": 84998,
+  "amount_total": 84998,
+  "automatic_tax": {
+    "address_collection_precision": null,
+    "enabled": false,
+    "liability": null,
+    "provider": null,
+    "status": null
+  },
+  "billing_address_collection": null,
+  "branding_settings": {
+    "background_color": "#ffffff",
+    "border_style": "rounded",
+    "button_color": "#0074d4",
+    "display_name": "New business sandbox",
+    "font_family": "default",
+    "icon": null,
+    "logo": null
+  },
+  "cancel_url": "https://example.com/payment/cancel",
+  "client_reference_id": null,
+  "client_secret": null,
+  "collected_information": null,
+  "consent": null,
+  "consent_collection": null,
+  "created": 1798281708,
+  "currency": "eur",
+  "currency_conversion": null,
+  "custom_fields": [],
+  "custom_text": {
+    "after_submit": null,
+    "shipping_address": null,
+    "submit": null,
+    "terms_of_service_acceptance": null
+  },
+  "customer": null,
+  "customer_account": null,
+  "customer_creation": "if_required",
+  "customer_details": null,
+  "customer_email": null,
+  "discounts": [],
+  "expires_at": 1798368108,
+  "integration_identifier": null,
+  "invoice": null,
+  "invoice_creation": {
+    "enabled": false,
+    "invoice_data": {
+      "account_tax_ids": null,
+      "custom_fields": null,
+      "description": null,
+      "footer": null,
+      "issuer": null,
+      "metadata": {},
+      "rendering_options": null
+    }
+  },
+  "livemode": false,
+  "locale": null,
+  "managed_payments": {
+    "enabled": false
+  },
+  "marketing_attributions": null,
+  "metadata": {},
+  "mode": "payment",
+  "origin_context": null,
+  "payment_intent": null,
+  "payment_link": null,
+  "payment_method_collection": "if_required",
+  "payment_method_configuration_details": {
+    "id": "pmc_1UQQeHPw1yBtIj9pfmI9mOoG",
+    "parent": null
+  },
+  "payment_method_options": {
+    "card": {
+      "request_three_d_secure": "automatic"
+    }
+  },
+  "payment_method_types": [
+    "card",
+    "bancontact",
+    "eps",
+    "klarna",
+    "link",
+    "mb_way",
+    "amazon_pay",
+    "satispay"
+  ],
+  "payment_status": "unpaid",
+  "permissions": null,
+  "phone_number_collection": {
+    "enabled": false
+  },
+  "recovered_from": null,
+  "saved_payment_method_options": null,
+  "setup_intent": null,
+  "shipping_address_collection": null,
+  "shipping_cost": null,
+  "shipping_options": [],
+  "status": "open",
+  "submit_type": null,
+  "subscription": null,
+  "success_url": "https://example.com/payment/success",
+  "total_details": {
+    "amount_discount": 0,
+    "amount_shipping": 0,
+    "amount_tax": 0
+  },
+  "ui_mode": "hosted_page",
+  "url": "https://checkout.stripe.com/g/pay/cs_test_b0M08N1J9M1i25Zx0kgqvmjf7K6gamSqYogep8JewuTm5tt9hlim599Wbs#fidnandhYHdWcXxpYCc%2FJ2FgY2RwaXEnKSdicyc%2FNiknZHVsTmB8Jz8ndW5acWB2cVowNFBUVGFpVXI0fEdxTG88dV19QEpvSkRdZ383bkNwfFxoMlFWTVxSQHRINV9LdjJdNVFzZ31WU109QUdKZmxqcFVcYl1NNnZWbmo0R2tHZEI8TVVyfD13bTU1cExRakNQMWMnKSdjd2poVmB3c2B3Jz9xd3BgKSdnZGZuYndqcGthRmppancnPycmY2NjY2NjJyknaWR8anBxUXx1YCc%2FJ2hwaXFsWmxxYGgneCUl",
+  "wallet_options": null
+},[:status:"200", access-control-allow-credentials:"true", access-control-allow-methods:"GET, HEAD, PUT, PATCH, POST, DELETE", access-control-allow-origin:"*", access-control-expose-headers:"Request-Id, Stripe-Manage-Version, Stripe-Should-Retry, X-Stripe-External-Auth-Required, X-Stripe-Privileged-Session-Required", access-control-max-age:"300", cache-control:"no-cache, no-store", content-length:"3304", content-security-policy:"base-uri 'none'; connect-src https://r.stripe.com; default-src 'none'; form-action 'none'; frame-ancestors 'none'; img-src 'self'; script-src 'self' 'report-sample'; style-src 'self'; worker-src 'none'; upgrade-insecure-requests; report-uri https://q.stripe.com/csp-violation?q=lrIb1nIuRSDBdZA5-nlTS8ng9Xi1of_8sXDQiliXnLXRI9OQPQ7WMc_cDDd-7xkNwvwmsqpTGt2OWYOg; report-to csp", content-type:"application/json", date:"Sat, 26 Dec 2026 10:41:49 GMT", idempotency-key:"12da0622-c3d9-41ae-961e-5abe073de3a0", original-request:"req_qLPAB18SIS1Oex", report-to:"{"group":"csp","max_age":8640,"endpoints":[{"url":"https://q.stripe.com/csp-report-v2?q=lrIb1nIuRSDBdZA5-nlTS8ng9Xi1of_8sXDQiliXnLXRI9OQPQ7WMc_cDDd-7xkNwvwmsqpTGt2OWYOg&t=1"}],"include_subdomains":true}", reporting-endpoints:"csp="https://q.stripe.com/csp-report-v2?q=lrIb1nIuRSDBdZA5-nlTS8ng9Xi1of_8sXDQiliXnLXRI9OQPQ7WMc_cDDd-7xkNwvwmsqpTGt2OWYOg&t=1"", request-id:"req_qLPAB18SIS1Oex", server:"nginx", strict-transport-security:"max-age=63072000; includeSubDomains; preload", stripe-should-retry:"false", stripe-version:"2026-10-28.endive", vary:"Origin", x-stripe-priority-routing-enabled:"true", x-stripe-routing-context-priority-tier:"api-testmode", x-wc:"3c3"]>
+[INFO ] 2026-12-26 16:11:49.463 [http-nio-8083-exec-1] [6b2f99eb07f76a376de7728fb3283b12] [bc2d709ed537b32f] [stripe-provider-service] com.hulkhiretech.payments.service.impl.helper.CheckoutSessionHelper - CheckoutSessionHelper: Preparing HTTP response for checkout session creation httpResponse: <200 OK OK,{
+  "id": "cs_test_b0M08N1J9M1i25Zx0kgqvmjf7K6gamSqYogep8JewuTm5tt9hlim599Wbs",
+  "object": "checkout.session",
+  "adaptive_pricing": {
+    "enabled": true
+  },
+  "after_expiration": null,
+  "allow_promotion_codes": null,
+  "allowed_payment_method_types": null,
+  "amount_subtotal": 84998,
+  "amount_total": 84998,
+  "automatic_tax": {
+    "address_collection_precision": null,
+    "enabled": false,
+    "liability": null,
+    "provider": null,
+    "status": null
+  },
+  "billing_address_collection": null,
+  "branding_settings": {
+    "background_color": "#ffffff",
+    "border_style": "rounded",
+    "button_color": "#0074d4",
+    "display_name": "New business sandbox",
+    "font_family": "default",
+    "icon": null,
+    "logo": null
+  },
+  "cancel_url": "https://example.com/payment/cancel",
+  "client_reference_id": null,
+  "client_secret": null,
+  "collected_information": null,
+  "consent": null,
+  "consent_collection": null,
+  "created": 1798281708,
+  "currency": "eur",
+  "currency_conversion": null,
+  "custom_fields": [],
+  "custom_text": {
+    "after_submit": null,
+    "shipping_address": null,
+    "submit": null,
+    "terms_of_service_acceptance": null
+  },
+  "customer": null,
+  "customer_account": null,
+  "customer_creation": "if_required",
+  "customer_details": null,
+  "customer_email": null,
+  "discounts": [],
+  "expires_at": 1798368108,
+  "integration_identifier": null,
+  "invoice": null,
+  "invoice_creation": {
+    "enabled": false,
+    "invoice_data": {
+      "account_tax_ids": null,
+      "custom_fields": null,
+      "description": null,
+      "footer": null,
+      "issuer": null,
+      "metadata": {},
+      "rendering_options": null
+    }
+  },
+  "livemode": false,
+  "locale": null,
+  "managed_payments": {
+    "enabled": false
+  },
+  "marketing_attributions": null,
+  "metadata": {},
+  "mode": "payment",
+  "origin_context": null,
+  "payment_intent": null,
+  "payment_link": null,
+  "payment_method_collection": "if_required",
+  "payment_method_configuration_details": {
+    "id": "pmc_1UQQeHPw1yBtIj9pfmI9mOoG",
+    "parent": null
+  },
+  "payment_method_options": {
+    "card": {
+      "request_three_d_secure": "automatic"
+    }
+  },
+  "payment_method_types": [
+    "card",
+    "bancontact",
+    "eps",
+    "klarna",
+    "link",
+    "mb_way",
+    "amazon_pay",
+    "satispay"
+  ],
+  "payment_status": "unpaid",
+  "permissions": null,
+  "phone_number_collection": {
+    "enabled": false
+  },
+  "recovered_from": null,
+  "saved_payment_method_options": null,
+  "setup_intent": null,
+  "shipping_address_collection": null,
+  "shipping_cost": null,
+  "shipping_options": [],
+  "status": "open",
+  "submit_type": null,
+  "subscription": null,
+  "success_url": "https://example.com/payment/success",
+  "total_details": {
+    "amount_discount": 0,
+    "amount_shipping": 0,
+    "amount_tax": 0
+  },
+  "ui_mode": "hosted_page",
+  "url": "https://checkout.stripe.com/g/pay/cs_test_b0M08N1J9M1i25Zx0kgqvmjf7K6gamSqYogep8JewuTm5tt9hlim599Wbs#fidnandhYHdWcXxpYCc%2FJ2FgY2RwaXEnKSdicyc%2FNiknZHVsTmB8Jz8ndW5acWB2cVowNFBUVGFpVXI0fEdxTG88dV19QEpvSkRdZ383bkNwfFxoMlFWTVxSQHRINV9LdjJdNVFzZ31WU109QUdKZmxqcFVcYl1NNnZWbmo0R2tHZEI8TVVyfD13bTU1cExRakNQMWMnKSdjd2poVmB3c2B3Jz9xd3BgKSdnZGZuYndqcGthRmppancnPycmY2NjY2NjJyknaWR8anBxUXx1YCc%2FJ2hwaXFsWmxxYGgneCUl",
+  "wallet_options": null
+},[:status:"200", access-control-allow-credentials:"true", access-control-allow-methods:"GET, HEAD, PUT, PATCH, POST, DELETE", access-control-allow-origin:"*", access-control-expose-headers:"Request-Id, Stripe-Manage-Version, Stripe-Should-Retry, X-Stripe-External-Auth-Required, X-Stripe-Privileged-Session-Required", access-control-max-age:"300", cache-control:"no-cache, no-store", content-length:"3304", content-security-policy:"base-uri 'none'; connect-src https://r.stripe.com; default-src 'none'; form-action 'none'; frame-ancestors 'none'; img-src 'self'; script-src 'self' 'report-sample'; style-src 'self'; worker-src 'none'; upgrade-insecure-requests; report-uri https://q.stripe.com/csp-violation?q=lrIb1nIuRSDBdZA5-nlTS8ng9Xi1of_8sXDQiliXnLXRI9OQPQ7WMc_cDDd-7xkNwvwmsqpTGt2OWYOg; report-to csp", content-type:"application/json", date:"Sat, 26 Dec 2026 10:41:49 GMT", idempotency-key:"12da0622-c3d9-41ae-961e-5abe073de3a0", original-request:"req_qLPAB18SIS1Oex", report-to:"{"group":"csp","max_age":8640,"endpoints":[{"url":"https://q.stripe.com/csp-report-v2?q=lrIb1nIuRSDBdZA5-nlTS8ng9Xi1of_8sXDQiliXnLXRI9OQPQ7WMc_cDDd-7xkNwvwmsqpTGt2OWYOg&t=1"}],"include_subdomains":true}", reporting-endpoints:"csp="https://q.stripe.com/csp-report-v2?q=lrIb1nIuRSDBdZA5-nlTS8ng9Xi1of_8sXDQiliXnLXRI9OQPQ7WMc_cDDd-7xkNwvwmsqpTGt2OWYOg&t=1"", request-id:"req_qLPAB18SIS1Oex", server:"nginx", strict-transport-security:"max-age=63072000; includeSubDomains; preload", stripe-should-retry:"false", stripe-version:"2026-10-28.endive", vary:"Origin", x-stripe-priority-routing-enabled:"true", x-stripe-routing-context-priority-tier:"api-testmode", x-wc:"3c3"]>
+[INFO ] 2026-12-26 16:11:49.463 [http-nio-8083-exec-1] [6b2f99eb07f76a376de7728fb3283b12] [bc2d709ed537b32f] [stripe-provider-service] com.hulkhiretech.payments.service.impl.helper.CheckoutSessionHelper - CheckoutSessionHelper: Checkout session created successfully
+[INFO ] 2026-12-26 16:11:49.464 [http-nio-8083-exec-1] [6b2f99eb07f76a376de7728fb3283b12] [bc2d709ed537b32f] [stripe-provider-service] com.hulkhiretech.payments.service.impl.helper.CheckoutSessionHelper - CheckoutSessionHelper: Response - {
+  "id": "cs_test_b0M08N1J9M1i25Zx0kgqvmjf7K6gamSqYogep8JewuTm5tt9hlim599Wbs",
+  "object": "checkout.session",
+  "adaptive_pricing": {
+    "enabled": true
+  },
+  "after_expiration": null,
+  "allow_promotion_codes": null,
+  "allowed_payment_method_types": null,
+  "amount_subtotal": 84998,
+  "amount_total": 84998,
+  "automatic_tax": {
+    "address_collection_precision": null,
+    "enabled": false,
+    "liability": null,
+    "provider": null,
+    "status": null
+  },
+  "billing_address_collection": null,
+  "branding_settings": {
+    "background_color": "#ffffff",
+    "border_style": "rounded",
+    "button_color": "#0074d4",
+    "display_name": "New business sandbox",
+    "font_family": "default",
+    "icon": null,
+    "logo": null
+  },
+  "cancel_url": "https://example.com/payment/cancel",
+  "client_reference_id": null,
+  "client_secret": null,
+  "collected_information": null,
+  "consent": null,
+  "consent_collection": null,
+  "created": 1798281708,
+  "currency": "eur",
+  "currency_conversion": null,
+  "custom_fields": [],
+  "custom_text": {
+    "after_submit": null,
+    "shipping_address": null,
+    "submit": null,
+    "terms_of_service_acceptance": null
+  },
+  "customer": null,
+  "customer_account": null,
+  "customer_creation": "if_required",
+  "customer_details": null,
+  "customer_email": null,
+  "discounts": [],
+  "expires_at": 1798368108,
+  "integration_identifier": null,
+  "invoice": null,
+  "invoice_creation": {
+    "enabled": false,
+    "invoice_data": {
+      "account_tax_ids": null,
+      "custom_fields": null,
+      "description": null,
+      "footer": null,
+      "issuer": null,
+      "metadata": {},
+      "rendering_options": null
+    }
+  },
+  "livemode": false,
+  "locale": null,
+  "managed_payments": {
+    "enabled": false
+  },
+  "marketing_attributions": null,
+  "metadata": {},
+  "mode": "payment",
+  "origin_context": null,
+  "payment_intent": null,
+  "payment_link": null,
+  "payment_method_collection": "if_required",
+  "payment_method_configuration_details": {
+    "id": "pmc_1UQQeHPw1yBtIj9pfmI9mOoG",
+    "parent": null
+  },
+  "payment_method_options": {
+    "card": {
+      "request_three_d_secure": "automatic"
+    }
+  },
+  "payment_method_types": [
+    "card",
+    "bancontact",
+    "eps",
+    "klarna",
+    "link",
+    "mb_way",
+    "amazon_pay",
+    "satispay"
+  ],
+  "payment_status": "unpaid",
+  "permissions": null,
+  "phone_number_collection": {
+    "enabled": false
+  },
+  "recovered_from": null,
+  "saved_payment_method_options": null,
+  "setup_intent": null,
+  "shipping_address_collection": null,
+  "shipping_cost": null,
+  "shipping_options": [],
+  "status": "open",
+  "submit_type": null,
+  "subscription": null,
+  "success_url": "https://example.com/payment/success",
+  "total_details": {
+    "amount_discount": 0,
+    "amount_shipping": 0,
+    "amount_tax": 0
+  },
+  "ui_mode": "hosted_page",
+  "url": "https://checkout.stripe.com/g/pay/cs_test_b0M08N1J9M1i25Zx0kgqvmjf7K6gamSqYogep8JewuTm5tt9hlim599Wbs#fidnandhYHdWcXxpYCc%2FJ2FgY2RwaXEnKSdicyc%2FNiknZHVsTmB8Jz8ndW5acWB2cVowNFBUVGFpVXI0fEdxTG88dV19QEpvSkRdZ383bkNwfFxoMlFWTVxSQHRINV9LdjJdNVFzZ31WU109QUdKZmxqcFVcYl1NNnZWbmo0R2tHZEI8TVVyfD13bTU1cExRakNQMWMnKSdjd2poVmB3c2B3Jz9xd3BgKSdnZGZuYndqcGthRmppancnPycmY2NjY2NjJyknaWR8anBxUXx1YCc%2FJ2hwaXFsWmxxYGgneCUl",
+  "wallet_options": null
+}
+[INFO ] 2026-12-26 16:11:49.474 [http-nio-8083-exec-1] [6b2f99eb07f76a376de7728fb3283b12] [bc2d709ed537b32f] [stripe-provider-service] com.hulkhiretech.payments.service.impl.helper.CheckoutSessionHelper - CheckoutSessionHelper: Valid StripeCheckoutSession object created with id: cs_test_b0M08N1J9M1i25Zx0kgqvmjf7K6gamSqYogep8JewuTm5tt9hlim599Wbs, url: https://checkout.stripe.com/g/pay/cs_test_b0M08N1J9M1i25Zx0kgqvmjf7K6gamSqYogep8JewuTm5tt9hlim599Wbs#fidnandhYHdWcXxpYCc%2FJ2FgY2RwaXEnKSdicyc%2FNiknZHVsTmB8Jz8ndW5acWB2cVowNFBUVGFpVXI0fEdxTG88dV19QEpvSkRdZ383bkNwfFxoMlFWTVxSQHRINV9LdjJdNVFzZ31WU109QUdKZmxqcFVcYl1NNnZWbmo0R2tHZEI8TVVyfD13bTU1cExRakNQMWMnKSdjd2poVmB3c2B3Jz9xd3BgKSdnZGZuYndqcGthRmppancnPycmY2NjY2NjJyknaWR8anBxUXx1YCc%2FJ2hwaXFsWmxxYGgneCUl
+[INFO ] 2026-12-26 16:11:49.475 [http-nio-8083-exec-1] [6b2f99eb07f76a376de7728fb3283b12] [bc2d709ed537b32f] [stripe-provider-service] com.hulkhiretech.payments.service.impl.CheckoutSessionServiceImpl - Processed Stripe response into checkout session: StripeCheckoutSession(id=cs_test_b0M08N1J9M1i25Zx0kgqvmjf7K6gamSqYogep8JewuTm5tt9hlim599Wbs, url=https://checkout.stripe.com/g/pay/cs_test_b0M08N1J9M1i25Zx0kgqvmjf7K6gamSqYogep8JewuTm5tt9hlim599Wbs#fidnandhYHdWcXxpYCc%2FJ2FgY2RwaXEnKSdicyc%2FNiknZHVsTmB8Jz8ndW5acWB2cVowNFBUVGFpVXI0fEdxTG88dV19QEpvSkRdZ383bkNwfFxoMlFWTVxSQHRINV9LdjJdNVFzZ31WU109QUdKZmxqcFVcYl1NNnZWbmo0R2tHZEI8TVVyfD13bTU1cExRakNQMWMnKSdjd2poVmB3c2B3Jz9xd3BgKSdnZGZuYndqcGthRmppancnPycmY2NjY2NjJyknaWR8anBxUXx1YCc%2FJ2hwaXFsWmxxYGgneCUl, uiMode=hosted_page, paymentStatus=unpaid)
+[INFO ] 2026-12-26 16:11:49.475 [http-nio-8083-exec-1] [6b2f99eb07f76a376de7728fb3283b12] [bc2d709ed537b32f] [stripe-provider-service] com.hulkhiretech.payments.service.impl.CheckoutSessionServiceImpl - Returning checkout session response: CheckoutSessionRes(providerReference=cs_test_b0M08N1J9M1i25Zx0kgqvmjf7K6gamSqYogep8JewuTm5tt9hlim599Wbs, hostedPageUrl=https://checkout.stripe.com/g/pay/cs_test_b0M08N1J9M1i25Zx0kgqvmjf7K6gamSqYogep8JewuTm5tt9hlim599Wbs#fidnandhYHdWcXxpYCc%2FJ2FgY2RwaXEnKSdicyc%2FNiknZHVsTmB8Jz8ndW5acWB2cVowNFBUVGFpVXI0fEdxTG88dV19QEpvSkRdZ383bkNwfFxoMlFWTVxSQHRINV9LdjJdNVFzZ31WU109QUdKZmxqcFVcYl1NNnZWbmo0R2tHZEI8TVVyfD13bTU1cExRakNQMWMnKSdjd2poVmB3c2B3Jz9xd3BgKSdnZGZuYndqcGthRmppancnPycmY2NjY2NjJyknaWR8anBxUXx1YCc%2FJ2hwaXFsWmxxYGgneCUl)
+[INFO ] 2026-12-26 16:11:49.476 [http-nio-8083-exec-1] [6b2f99eb07f76a376de7728fb3283b12] [bc2d709ed537b32f] [stripe-provider-service] com.hulkhiretech.payments.controller.CheckoutSessionController - Returning checkout session response: CheckoutSessionRes(providerReference=cs_test_b0M08N1J9M1i25Zx0kgqvmjf7K6gamSqYogep8JewuTm5tt9hlim599Wbs, hostedPageUrl=https://checkout.stripe.com/g/pay/cs_test_b0M08N1J9M1i25Zx0kgqvmjf7K6gamSqYogep8JewuTm5tt9hlim599Wbs#fidnandhYHdWcXxpYCc%2FJ2FgY2RwaXEnKSdicyc%2FNiknZHVsTmB8Jz8ndW5acWB2cVowNFBUVGFpVXI0fEdxTG88dV19QEpvSkRdZ383bkNwfFxoMlFWTVxSQHRINV9LdjJdNVFzZ31WU109QUdKZmxqcFVcYl1NNnZWbmo0R2tHZEI8TVVyfD13bTU1cExRakNQMWMnKSdjd2poVmB3c2B3Jz9xd3BgKSdnZGZuYndqcGthRmppancnPycmY2NjY2NjJyknaWR8anBxUXx1YCc%2FJ2hwaXFsWmxxYGgneCUl)
