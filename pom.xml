@@ -74,6 +74,13 @@
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-actuator</artifactId>
 		</dependency>
+
+		<!-- add eureka client -->
+		<dependency>
+        	<groupId>org.springframework.cloud</groupId>
+        	<artifactId>spring-cloud-starter-netflix-eureka-client</artifactId>
+    	</dependency>
+
  
 		<!-- add logging dependency micrometer -->
 		<dependency>
@@ -85,8 +92,20 @@
 			<artifactId>micrometer-tracing-bridge-brave</artifactId>
 		</dependency>
 
-		
 	</dependencies>
+
+	<dependencyManagement>
+		<dependencies>
+		<dependency>
+			<groupId>org.springframework.cloud</groupId>
+			<artifactId>spring-cloud-dependencies</artifactId>
+			<version>2024.0.1</version> <!-- Use a version compatible with Spring Boot 3.4.2 -->
+			<type>pom</type>
+			<scope>import</scope>
+		</dependency>
+		
+		</dependencies>
+	</dependencyManagement>
 
 	<build>
 		<finalName>stripe-provider-service</finalName>

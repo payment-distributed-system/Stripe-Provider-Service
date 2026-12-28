@@ -1,5 +1,7 @@
 package com.hulkhiretech.payments.config;
 
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.cloud.client.loadbalancer.LoadBalanced;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.web.client.RestClient;
@@ -14,4 +16,16 @@ public class AppConfig {
     public RestClient restBuilder() {
         return RestClient.builder().build();
     }
+
+   @Bean
+   @LoadBalanced
+   public RestClient.Builder loadBalancedRestClientBuilder() {
+       return RestClient.builder();
+   }
+
+//    @Bean
+//    public RestClient restClient(@Autowired RestClient.Builder builder) {
+//        return builder.build();
+//    }
+
 }

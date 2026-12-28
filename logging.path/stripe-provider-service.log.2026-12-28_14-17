@@ -1,0 +1,467 @@
+[INFO ] 2026-12-28 14:17:15.767 [File Watcher] [] [] [stripe-provider-service] org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener - Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+[INFO ] 2026-12-28 14:17:15.777 [Thread-31] [] [] [stripe-provider-service] org.springframework.cloud.netflix.eureka.serviceregistry.EurekaServiceRegistry - Unregistering application STRIPE-PROVIDER-SERVICE with eureka with status DOWN
+[INFO ] 2026-12-28 14:17:15.778 [Thread-31] [] [] [stripe-provider-service] com.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1798447635778, current=DOWN, previous=UP]
+[INFO ] 2026-12-28 14:17:15.779 [DiscoveryClient-InstanceInfoReplicator-%d] [] [] [stripe-provider-service] com.netflix.discovery.DiscoveryClient - DiscoveryClient_STRIPE-PROVIDER-SERVICE/stripe-provider-service:192.168.55.101:8083: registering service...
+[INFO ] 2026-12-28 14:17:15.787 [Thread-31] [] [] [stripe-provider-service] org.springframework.boot.web.embedded.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+[INFO ] 2026-12-28 14:17:15.789 [tomcat-shutdown] [] [] [stripe-provider-service] org.apache.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8083"]
+[INFO ] 2026-12-28 14:17:15.791 [DiscoveryClient-InstanceInfoReplicator-%d] [] [] [stripe-provider-service] com.netflix.discovery.DiscoveryClient - DiscoveryClient_STRIPE-PROVIDER-SERVICE/stripe-provider-service:192.168.55.101:8083 - registration status: 204
+[INFO ] 2026-12-28 14:17:15.797 [tomcat-shutdown] [] [] [stripe-provider-service] org.springframework.boot.web.embedded.tomcat.GracefulShutdown - Graceful shutdown complete
+[INFO ] 2026-12-28 14:17:15.799 [Thread-31] [] [] [stripe-provider-service] org.apache.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8083"]
+[INFO ] 2026-12-28 14:17:15.809 [Thread-31] [] [] [stripe-provider-service] com.netflix.discovery.DiscoveryClient - Shutting down DiscoveryClient ...
+[INFO ] 2026-12-28 14:17:18.812 [Thread-31] [] [] [stripe-provider-service] com.netflix.discovery.DiscoveryClient - Unregistering ...
+[INFO ] 2026-12-28 14:17:18.817 [Thread-31] [] [] [stripe-provider-service] com.netflix.discovery.DiscoveryClient - DiscoveryClient_STRIPE-PROVIDER-SERVICE/stripe-provider-service:192.168.55.101:8083 - deregister  status: 200
+[INFO ] 2026-12-28 14:17:18.817 [Thread-31] [] [] [stripe-provider-service] com.netflix.discovery.DiscoveryClient - Completed shut down of DiscoveryClient
+[INFO ] 2026-12-28 14:17:18.972 [restartedMain] [] [] [stripe-provider-service] com.hulkhiretech.payments.StripeProviderServiceApplication - Starting StripeProviderServiceApplication using Java 24.0.1 with PID 24580 (E:\payment-integration-system\repo\stripe-provider-service\target\classes started by mskar in E:\payment-integration-system\repo\stripe-provider-service)
+[DEBUG] 2026-12-28 14:17:18.972 [restartedMain] [] [] [stripe-provider-service] com.hulkhiretech.payments.StripeProviderServiceApplication - Running with Spring Boot v3.4.2, Spring v6.2.2
+[INFO ] 2026-12-28 14:17:18.972 [restartedMain] [] [] [stripe-provider-service] com.hulkhiretech.payments.StripeProviderServiceApplication - The following 1 profile is active: "local"
+[INFO ] 2026-12-28 14:17:19.389 [restartedMain] [] [] [stripe-provider-service] org.springframework.cloud.context.scope.GenericScope - BeanFactory id=988e0bac-bc12-3b5e-a5dc-12ca085b684a
+[INFO ] 2026-12-28 14:17:19.430 [restartedMain] [] [] [stripe-provider-service] org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8083 (http)
+[INFO ] 2026-12-28 14:17:19.431 [restartedMain] [] [] [stripe-provider-service] org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8083"]
+[INFO ] 2026-12-28 14:17:19.431 [restartedMain] [] [] [stripe-provider-service] org.apache.catalina.core.StandardService - Starting service [Tomcat]
+[INFO ] 2026-12-28 14:17:19.432 [restartedMain] [] [] [stripe-provider-service] org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.34]
+[INFO ] 2026-12-28 14:17:19.477 [restartedMain] [] [] [stripe-provider-service] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+[INFO ] 2026-12-28 14:17:19.477 [restartedMain] [] [] [stripe-provider-service] org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 501 ms
+[INFO ] 2026-12-28 14:17:19.614 [restartedMain] [] [] [stripe-provider-service] org.springframework.validation.beanvalidation.OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+[WARN ] 2026-12-28 14:17:19.827 [restartedMain] [] [] [stripe-provider-service] org.springframework.boot.devtools.autoconfigure.OptionalLiveReloadServer - Unable to start LiveReload server
+[INFO ] 2026-12-28 14:17:19.846 [restartedMain] [] [] [stripe-provider-service] org.springframework.cloud.netflix.eureka.config.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestTemplate.
+[WARN ] 2026-12-28 14:17:19.870 [restartedMain] [] [] [stripe-provider-service] org.springframework.cloud.loadbalancer.config.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+[INFO ] 2026-12-28 14:17:19.874 [restartedMain] [] [] [stripe-provider-service] org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver - Exposing 17 endpoints beneath base path '/actuator'
+[INFO ] 2026-12-28 14:17:19.923 [restartedMain] [] [] [stripe-provider-service] org.springframework.cloud.netflix.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+[INFO ] 2026-12-28 14:17:19.927 [restartedMain] [] [] [stripe-provider-service] com.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+[INFO ] 2026-12-28 14:17:19.928 [restartedMain] [] [] [stripe-provider-service] com.netflix.discovery.shared.resolver.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+[INFO ] 2026-12-28 14:17:19.929 [restartedMain] [] [] [stripe-provider-service] com.netflix.discovery.DiscoveryClient - Disable delta property : false
+[INFO ] 2026-12-28 14:17:19.929 [restartedMain] [] [] [stripe-provider-service] com.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+[INFO ] 2026-12-28 14:17:19.929 [restartedMain] [] [] [stripe-provider-service] com.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+[INFO ] 2026-12-28 14:17:19.929 [restartedMain] [] [] [stripe-provider-service] com.netflix.discovery.DiscoveryClient - Application is null : false
+[INFO ] 2026-12-28 14:17:19.930 [restartedMain] [] [] [stripe-provider-service] com.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+[INFO ] 2026-12-28 14:17:19.930 [restartedMain] [] [] [stripe-provider-service] com.netflix.discovery.DiscoveryClient - Application version is -1: true
+[INFO ] 2026-12-28 14:17:19.930 [restartedMain] [] [] [stripe-provider-service] com.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+[INFO ] 2026-12-28 14:17:19.987 [restartedMain] [] [] [stripe-provider-service] com.netflix.discovery.DiscoveryClient - The response status is 200
+[INFO ] 2026-12-28 14:17:19.988 [restartedMain] [] [] [stripe-provider-service] com.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 5
+[INFO ] 2026-12-28 14:17:19.988 [restartedMain] [] [] [stripe-provider-service] com.netflix.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+[INFO ] 2026-12-28 14:17:19.988 [restartedMain] [] [] [stripe-provider-service] com.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1798447639988 with initial instances count: 2
+[INFO ] 2026-12-28 14:17:19.991 [restartedMain] [] [] [stripe-provider-service] org.springframework.cloud.netflix.eureka.serviceregistry.EurekaServiceRegistry - Registering application STRIPE-PROVIDER-SERVICE with eureka with status UP
+[INFO ] 2026-12-28 14:17:19.991 [restartedMain] [] [] [stripe-provider-service] com.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1798447639991, current=UP, previous=STARTING]
+[INFO ] 2026-12-28 14:17:19.991 [DiscoveryClient-InstanceInfoReplicator-%d] [] [] [stripe-provider-service] com.netflix.discovery.DiscoveryClient - DiscoveryClient_STRIPE-PROVIDER-SERVICE/stripe-provider-service:192.168.55.101:8083: registering service...
+[INFO ] 2026-12-28 14:17:19.992 [restartedMain] [] [] [stripe-provider-service] org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8083"]
+[INFO ] 2026-12-28 14:17:19.997 [restartedMain] [] [] [stripe-provider-service] org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8083 (http) with context path '/'
+[INFO ] 2026-12-28 14:17:19.999 [restartedMain] [] [] [stripe-provider-service] org.springframework.cloud.netflix.eureka.serviceregistry.EurekaAutoServiceRegistration - Updating port to 8083
+[INFO ] 2026-12-28 14:17:20.012 [DiscoveryClient-InstanceInfoReplicator-%d] [] [] [stripe-provider-service] com.netflix.discovery.DiscoveryClient - DiscoveryClient_STRIPE-PROVIDER-SERVICE/stripe-provider-service:192.168.55.101:8083 - registration status: 204
+[INFO ] 2026-12-28 14:17:20.013 [restartedMain] [] [] [stripe-provider-service] com.hulkhiretech.payments.StripeProviderServiceApplication - Started StripeProviderServiceApplication in 1.09 seconds (process running for 339.522)
+[INFO ] 2026-12-28 14:17:20.016 [restartedMain] [] [] [stripe-provider-service] org.springframework.boot.devtools.autoconfigure.ConditionEvaluationDeltaLoggingListener - Condition evaluation unchanged
+[INFO ] 2026-12-28 14:17:25.668 [restartedMain] [] [] [stripe-provider-service] com.hulkhiretech.payments.StripeProviderServiceApplication - Starting StripeProviderServiceApplication using Java 24.0.1 with PID 15908 (E:\payment-integration-system\repo\stripe-provider-service\target\classes started by mskar in E:\payment-integration-system\repo\stripe-provider-service)
+[DEBUG] 2026-12-28 14:17:25.672 [restartedMain] [] [] [stripe-provider-service] com.hulkhiretech.payments.StripeProviderServiceApplication - Running with Spring Boot v3.4.2, Spring v6.2.2
+[INFO ] 2026-12-28 14:17:25.673 [restartedMain] [] [] [stripe-provider-service] com.hulkhiretech.payments.StripeProviderServiceApplication - The following 1 profile is active: "local"
+[INFO ] 2026-12-28 14:17:25.772 [restartedMain] [] [] [stripe-provider-service] org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+[INFO ] 2026-12-28 14:17:25.772 [restartedMain] [] [] [stripe-provider-service] org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+[INFO ] 2026-12-28 14:17:27.434 [restartedMain] [] [] [stripe-provider-service] org.springframework.cloud.context.scope.GenericScope - BeanFactory id=988e0bac-bc12-3b5e-a5dc-12ca085b684a
+[INFO ] 2026-12-28 14:17:27.868 [restartedMain] [] [] [stripe-provider-service] org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8083 (http)
+[INFO ] 2026-12-28 14:17:27.883 [restartedMain] [] [] [stripe-provider-service] org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8083"]
+[INFO ] 2026-12-28 14:17:27.885 [restartedMain] [] [] [stripe-provider-service] org.apache.catalina.core.StandardService - Starting service [Tomcat]
+[INFO ] 2026-12-28 14:17:27.885 [restartedMain] [] [] [stripe-provider-service] org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.34]
+[INFO ] 2026-12-28 14:17:27.973 [restartedMain] [] [] [stripe-provider-service] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+[INFO ] 2026-12-28 14:17:27.973 [restartedMain] [] [] [stripe-provider-service] org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2200 ms
+[INFO ] 2026-12-28 14:17:28.786 [restartedMain] [] [] [stripe-provider-service] org.springframework.validation.beanvalidation.OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+[WARN ] 2026-12-28 14:17:29.688 [restartedMain] [] [] [stripe-provider-service] org.springframework.boot.devtools.autoconfigure.OptionalLiveReloadServer - Unable to start LiveReload server
+[INFO ] 2026-12-28 14:17:29.727 [restartedMain] [] [] [stripe-provider-service] org.springframework.cloud.netflix.eureka.config.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestTemplate.
+[WARN ] 2026-12-28 14:17:29.775 [restartedMain] [] [] [stripe-provider-service] org.springframework.cloud.loadbalancer.config.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+[INFO ] 2026-12-28 14:17:29.786 [restartedMain] [] [] [stripe-provider-service] org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver - Exposing 17 endpoints beneath base path '/actuator'
+[INFO ] 2026-12-28 14:17:29.914 [restartedMain] [] [] [stripe-provider-service] org.springframework.cloud.netflix.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+[INFO ] 2026-12-28 14:17:29.962 [restartedMain] [] [] [stripe-provider-service] com.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+[INFO ] 2026-12-28 14:17:29.968 [restartedMain] [] [] [stripe-provider-service] com.netflix.discovery.shared.resolver.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+[INFO ] 2026-12-28 14:17:29.981 [restartedMain] [] [] [stripe-provider-service] com.netflix.discovery.DiscoveryClient - Disable delta property : false
+[INFO ] 2026-12-28 14:17:29.982 [restartedMain] [] [] [stripe-provider-service] com.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+[INFO ] 2026-12-28 14:17:29.982 [restartedMain] [] [] [stripe-provider-service] com.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+[INFO ] 2026-12-28 14:17:29.982 [restartedMain] [] [] [stripe-provider-service] com.netflix.discovery.DiscoveryClient - Application is null : false
+[INFO ] 2026-12-28 14:17:29.982 [restartedMain] [] [] [stripe-provider-service] com.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+[INFO ] 2026-12-28 14:17:29.982 [restartedMain] [] [] [stripe-provider-service] com.netflix.discovery.DiscoveryClient - Application version is -1: true
+[INFO ] 2026-12-28 14:17:29.983 [restartedMain] [] [] [stripe-provider-service] com.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+[INFO ] 2026-12-28 14:17:30.340 [restartedMain] [] [] [stripe-provider-service] com.netflix.discovery.DiscoveryClient - The response status is 200
+[INFO ] 2026-12-28 14:17:30.342 [restartedMain] [] [] [stripe-provider-service] com.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 5
+[INFO ] 2026-12-28 14:17:30.347 [restartedMain] [] [] [stripe-provider-service] com.netflix.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+[INFO ] 2026-12-28 14:17:30.352 [restartedMain] [] [] [stripe-provider-service] com.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1798447650349 with initial instances count: 2
+[INFO ] 2026-12-28 14:17:30.357 [restartedMain] [] [] [stripe-provider-service] org.springframework.cloud.netflix.eureka.serviceregistry.EurekaServiceRegistry - Registering application STRIPE-PROVIDER-SERVICE with eureka with status UP
+[INFO ] 2026-12-28 14:17:30.358 [restartedMain] [] [] [stripe-provider-service] com.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1798447650358, current=UP, previous=STARTING]
+[INFO ] 2026-12-28 14:17:30.361 [DiscoveryClient-InstanceInfoReplicator-%d] [] [] [stripe-provider-service] com.netflix.discovery.DiscoveryClient - DiscoveryClient_STRIPE-PROVIDER-SERVICE/stripe-provider-service:192.168.55.101:8083: registering service...
+[INFO ] 2026-12-28 14:17:30.362 [restartedMain] [] [] [stripe-provider-service] org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8083"]
+[INFO ] 2026-12-28 14:17:30.397 [restartedMain] [] [] [stripe-provider-service] org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8083 (http) with context path '/'
+[INFO ] 2026-12-28 14:17:30.399 [restartedMain] [] [] [stripe-provider-service] org.springframework.cloud.netflix.eureka.serviceregistry.EurekaAutoServiceRegistration - Updating port to 8083
+[INFO ] 2026-12-28 14:17:30.425 [DiscoveryClient-InstanceInfoReplicator-%d] [] [] [stripe-provider-service] com.netflix.discovery.DiscoveryClient - DiscoveryClient_STRIPE-PROVIDER-SERVICE/stripe-provider-service:192.168.55.101:8083 - registration status: 204
+[INFO ] 2026-12-28 14:17:30.428 [restartedMain] [] [] [stripe-provider-service] com.hulkhiretech.payments.StripeProviderServiceApplication - Started StripeProviderServiceApplication in 5.468 seconds (process running for 6.89)
+[INFO ] 2026-12-28 14:17:32.204 [RMI TCP Connection(1)-192.168.55.101] [] [] [stripe-provider-service] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+[INFO ] 2026-12-28 14:17:32.205 [RMI TCP Connection(1)-192.168.55.101] [] [] [stripe-provider-service] org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+[INFO ] 2026-12-28 14:17:32.206 [RMI TCP Connection(1)-192.168.55.101] [] [] [stripe-provider-service] org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+[INFO ] 2026-12-28 14:17:38.924 [http-nio-8083-exec-1] [6b32222ae085e815973039a27d0af5fa] [973039a27d0af5fa] [stripe-provider-service] com.hulkhiretech.payments.controller.CheckoutSessionController - Received checkout session request
+[INFO ] 2026-12-28 14:17:38.924 [http-nio-8083-exec-1] [6b32222ae085e815973039a27d0af5fa] [973039a27d0af5fa] [stripe-provider-service] com.hulkhiretech.payments.service.impl.CheckoutSessionServiceImpl - Creating checkout session for request: CheckoutSessionRequest(cancelUrl=https://shop.example.com/payment/cancel, successUrl=https://shop.example.com/payment/success, lineItems=[CheckoutSessionRequest.LineItem(quantity=2, currency=EUR, productName=Wireless Keyboard, unitAmount=1999), CheckoutSessionRequest.LineItem(quantity=1, currency=EUR, productName=Wireless Mouse, unitAmount=2000)])
+[INFO ] 2026-12-28 14:17:38.927 [http-nio-8083-exec-1] [6b32222ae085e815973039a27d0af5fa] [973039a27d0af5fa] [stripe-provider-service] com.hulkhiretech.payments.service.impl.helper.CheckoutSessionHelper - CheckoutSessionHelper: Preparing HTTP request for checkout session creation with request: CheckoutSessionRequest(cancelUrl=https://shop.example.com/payment/cancel, successUrl=https://shop.example.com/payment/success, lineItems=[CheckoutSessionRequest.LineItem(quantity=2, currency=EUR, productName=Wireless Keyboard, unitAmount=1999), CheckoutSessionRequest.LineItem(quantity=1, currency=EUR, productName=Wireless Mouse, unitAmount=2000)])
+[INFO ] 2026-12-28 14:17:38.929 [http-nio-8083-exec-1] [6b32222ae085e815973039a27d0af5fa] [973039a27d0af5fa] [stripe-provider-service] com.hulkhiretech.payments.service.impl.helper.CheckoutSessionHelper - CheckoutSessionHelper: HTTP request prepared: HttpRequest(url=https://api.stripe.com/v1/checkout/sessions, method=POST, headers=[Content-Type:"application/x-www-form-urlencoded"], body={mode=[payment], cancel_url=[https://shop.example.com/payment/cancel], success_url=[https://shop.example.com/payment/success], line_items[0][quantity]=[2], line_items[0][price_data][currency]=[EUR], line_items[0][price_data][product_data][name]=[Wireless Keyboard], line_items[0][price_data][unit_amount]=[1999], line_items[1][quantity]=[1], line_items[1][price_data][currency]=[EUR], line_items[1][price_data][product_data][name]=[Wireless Mouse], line_items[1][price_data][unit_amount]=[2000]})
+[INFO ] 2026-12-28 14:17:38.930 [http-nio-8083-exec-1] [6b32222ae085e815973039a27d0af5fa] [973039a27d0af5fa] [stripe-provider-service] com.hulkhiretech.payments.service.impl.CheckoutSessionServiceImpl - Sending request to Stripe: HttpRequest(url=https://api.stripe.com/v1/checkout/sessions, method=POST, headers=[Content-Type:"application/x-www-form-urlencoded"], body={mode=[payment], cancel_url=[https://shop.example.com/payment/cancel], success_url=[https://shop.example.com/payment/success], line_items[0][quantity]=[2], line_items[0][price_data][currency]=[EUR], line_items[0][price_data][product_data][name]=[Wireless Keyboard], line_items[0][price_data][unit_amount]=[1999], line_items[1][quantity]=[1], line_items[1][price_data][currency]=[EUR], line_items[1][price_data][product_data][name]=[Wireless Mouse], line_items[1][price_data][unit_amount]=[2000]})
+[INFO ] 2026-12-28 14:17:38.931 [http-nio-8083-exec-1] [6b32222ae085e815973039a27d0af5fa] [973039a27d0af5fa] [stripe-provider-service] com.hulkhiretech.payments.client.StripeClient - Sending HTTP request through the Stripe client
+[INFO ] 2026-12-28 14:17:38.931 [http-nio-8083-exec-1] [6b32222ae085e815973039a27d0af5fa] [973039a27d0af5fa] [stripe-provider-service] com.hulkhiretech.payments.client.StripeClient - Sending request with headers: [Content-Type:"application/x-www-form-urlencoded", Authorization:"Basic c2tfdGVzdF81MVVRUWRsUHcxeUJ0SWo5cFVnY3REWXVVMHJwS2FSbmZ0Z2thMjRVSnQ3MVpVbG4zanZhdHZxbFRJR3p2MGFtQ0JqV1lDYWdjVHFoQXZmU2lHMjFyelRGUDAwdGw3bnRXbXo6"]
+[INFO ] 2026-12-28 14:17:38.931 [http-nio-8083-exec-1] [6b32222ae085e815973039a27d0af5fa] [973039a27d0af5fa] [stripe-provider-service] com.hulkhiretech.payments.http.HttpServiceEngine - Received HTTP request in HttpServiceEngine: POST https://api.stripe.com/v1/checkout/sessions
+[INFO ] 2026-12-28 14:17:48.376 [http-nio-8083-exec-1] [6b32222ae085e815973039a27d0af5fa] [973039a27d0af5fa] [stripe-provider-service] com.hulkhiretech.payments.http.HttpServiceEngine - HttpServiceEngine: HTTP call completed with status 200 OK
+[INFO ] 2026-12-28 14:17:48.377 [http-nio-8083-exec-1] [6b32222ae085e815973039a27d0af5fa] [973039a27d0af5fa] [stripe-provider-service] com.hulkhiretech.payments.service.impl.CheckoutSessionServiceImpl - Received response from Stripe: <200 OK OK,{
+  "id": "cs_test_b0oddZzY88zCQ4oUxeW9RgressamuBAUzz8uj5jT5UUIOb7DURUPc4qyQn",
+  "object": "checkout.session",
+  "adaptive_pricing": {
+    "enabled": true
+  },
+  "after_expiration": null,
+  "allow_promotion_codes": null,
+  "allowed_payment_method_types": null,
+  "amount_subtotal": 5998,
+  "amount_total": 5998,
+  "automatic_tax": {
+    "address_collection_precision": null,
+    "enabled": false,
+    "liability": null,
+    "provider": null,
+    "status": null
+  },
+  "billing_address_collection": null,
+  "branding_settings": {
+    "background_color": "#ffffff",
+    "border_style": "rounded",
+    "button_color": "#0074d4",
+    "display_name": "New business sandbox",
+    "font_family": "default",
+    "icon": null,
+    "logo": null
+  },
+  "cancel_url": "https://shop.example.com/payment/cancel",
+  "client_reference_id": null,
+  "client_secret": null,
+  "collected_information": null,
+  "consent": null,
+  "consent_collection": null,
+  "created": 1798447659,
+  "currency": "eur",
+  "currency_conversion": null,
+  "custom_fields": [],
+  "custom_text": {
+    "after_submit": null,
+    "shipping_address": null,
+    "submit": null,
+    "terms_of_service_acceptance": null
+  },
+  "customer": null,
+  "customer_account": null,
+  "customer_creation": "if_required",
+  "customer_details": null,
+  "customer_email": null,
+  "discounts": [],
+  "expires_at": 1798534059,
+  "integration_identifier": null,
+  "invoice": null,
+  "invoice_creation": {
+    "enabled": false,
+    "invoice_data": {
+      "account_tax_ids": null,
+      "custom_fields": null,
+      "description": null,
+      "footer": null,
+      "issuer": null,
+      "metadata": {},
+      "rendering_options": null
+    }
+  },
+  "livemode": false,
+  "locale": null,
+  "managed_payments": {
+    "enabled": false
+  },
+  "marketing_attributions": null,
+  "metadata": {},
+  "mode": "payment",
+  "origin_context": null,
+  "payment_intent": null,
+  "payment_link": null,
+  "payment_method_collection": "if_required",
+  "payment_method_configuration_details": {
+    "id": "pmc_1UQQeHPw1yBtIj9pfmI9mOoG",
+    "parent": null
+  },
+  "payment_method_options": {
+    "card": {
+      "request_three_d_secure": "automatic"
+    }
+  },
+  "payment_method_types": [
+    "card",
+    "bancontact",
+    "eps",
+    "klarna",
+    "link",
+    "mb_way",
+    "amazon_pay",
+    "satispay"
+  ],
+  "payment_status": "unpaid",
+  "permissions": null,
+  "phone_number_collection": {
+    "enabled": false
+  },
+  "recovered_from": null,
+  "saved_payment_method_options": null,
+  "setup_intent": null,
+  "shipping_address_collection": null,
+  "shipping_cost": null,
+  "shipping_options": [],
+  "status": "open",
+  "submit_type": null,
+  "subscription": null,
+  "success_url": "https://shop.example.com/payment/success",
+  "total_details": {
+    "amount_discount": 0,
+    "amount_shipping": 0,
+    "amount_tax": 0
+  },
+  "ui_mode": "hosted_page",
+  "url": "https://checkout.stripe.com/g/pay/cs_test_b0oddZzY88zCQ4oUxeW9RgressamuBAUzz8uj5jT5UUIOb7DURUPc4qyQn#fidnandhYHdWcXxpYCc%2FJ2FgY2RwaXEnKSdicyc%2FNiknZHVsTmB8Jz8ndW5acWB2cVowNFBUVGFpVXI0fEdxTG88dV19QEpvSkRdZ383bkNwfFxoMlFWTVxSQHRINV9LdjJdNVFzZ31WU109QUdKZmxqcFVcYl1NNnZWbmo0R2tHZEI8TVVyfD13bTU1cExRakNQMWMnKSdjd2poVmB3c2B3Jz9xd3BgKSdnZGZuYndqcGthRmppancnPycmY2NjY2NjJyknaWR8anBxUXx1YCc%2FJ2hwaXFsWmxxYGgneCUl",
+  "wallet_options": null
+},[Server:"nginx", Date:"Mon, 28 Dec 2026 08:47:39 GMT", Content-Type:"application/json", Content-Length:"3312", Connection:"keep-alive", Access-Control-Allow-Credentials:"true", Access-Control-Allow-Methods:"GET, HEAD, PUT, PATCH, POST, DELETE", Access-Control-Allow-Origin:"*", Access-Control-Expose-Headers:"Request-Id, Stripe-Manage-Version, Stripe-Should-Retry, X-Stripe-External-Auth-Required, X-Stripe-Privileged-Session-Required", Access-Control-Max-Age:"300", Cache-Control:"no-cache, no-store", Content-Security-Policy:"base-uri 'none'; connect-src https://r.stripe.com; default-src 'none'; form-action 'none'; frame-ancestors 'none'; img-src 'self'; script-src 'self' 'report-sample'; style-src 'self'; worker-src 'none'; upgrade-insecure-requests; report-uri https://q.stripe.com/csp-violation?q=X6IRT4m8RtHr1KaA0GUfV6GiTTIHcnSgk4HNYC1L-QZIPRQzt4KEL9OhV4DVYj55adIZimCD18Hs4St9; report-to csp", Idempotency-Key:"ad761d91-a0b4-49ce-9f61-c89180273150", Original-Request:"req_d0lqnv2nwa6jpq", Report-To:"{"group":"csp","max_age":8640,"endpoints":[{"url":"https://q.stripe.com/csp-report-v2?q=X6IRT4m8RtHr1KaA0GUfV6GiTTIHcnSgk4HNYC1L-QZIPRQzt4KEL9OhV4DVYj55adIZimCD18Hs4St9&t=1"}],"include_subdomains":true}", Reporting-Endpoints:"csp="https://q.stripe.com/csp-report-v2?q=X6IRT4m8RtHr1KaA0GUfV6GiTTIHcnSgk4HNYC1L-QZIPRQzt4KEL9OhV4DVYj55adIZimCD18Hs4St9&t=1"", Request-Id:"req_d0lqnv2nwa6jpq", Stripe-Should-Retry:"false", Stripe-Version:"2026-10-28.endive", Vary:"Origin", X-Stripe-Priority-Routing-Enabled:"true", X-Stripe-Routing-Context-Priority-Tier:"api-testmode", X-Wc:"3c3", Strict-Transport-Security:"max-age=63072000; includeSubDomains; preload"]>
+[INFO ] 2026-12-28 14:17:48.378 [http-nio-8083-exec-1] [6b32222ae085e815973039a27d0af5fa] [973039a27d0af5fa] [stripe-provider-service] com.hulkhiretech.payments.service.impl.helper.CheckoutSessionHelper - CheckoutSessionHelper: Preparing HTTP response for checkout session creation httpResponse: <200 OK OK,{
+  "id": "cs_test_b0oddZzY88zCQ4oUxeW9RgressamuBAUzz8uj5jT5UUIOb7DURUPc4qyQn",
+  "object": "checkout.session",
+  "adaptive_pricing": {
+    "enabled": true
+  },
+  "after_expiration": null,
+  "allow_promotion_codes": null,
+  "allowed_payment_method_types": null,
+  "amount_subtotal": 5998,
+  "amount_total": 5998,
+  "automatic_tax": {
+    "address_collection_precision": null,
+    "enabled": false,
+    "liability": null,
+    "provider": null,
+    "status": null
+  },
+  "billing_address_collection": null,
+  "branding_settings": {
+    "background_color": "#ffffff",
+    "border_style": "rounded",
+    "button_color": "#0074d4",
+    "display_name": "New business sandbox",
+    "font_family": "default",
+    "icon": null,
+    "logo": null
+  },
+  "cancel_url": "https://shop.example.com/payment/cancel",
+  "client_reference_id": null,
+  "client_secret": null,
+  "collected_information": null,
+  "consent": null,
+  "consent_collection": null,
+  "created": 1798447659,
+  "currency": "eur",
+  "currency_conversion": null,
+  "custom_fields": [],
+  "custom_text": {
+    "after_submit": null,
+    "shipping_address": null,
+    "submit": null,
+    "terms_of_service_acceptance": null
+  },
+  "customer": null,
+  "customer_account": null,
+  "customer_creation": "if_required",
+  "customer_details": null,
+  "customer_email": null,
+  "discounts": [],
+  "expires_at": 1798534059,
+  "integration_identifier": null,
+  "invoice": null,
+  "invoice_creation": {
+    "enabled": false,
+    "invoice_data": {
+      "account_tax_ids": null,
+      "custom_fields": null,
+      "description": null,
+      "footer": null,
+      "issuer": null,
+      "metadata": {},
+      "rendering_options": null
+    }
+  },
+  "livemode": false,
+  "locale": null,
+  "managed_payments": {
+    "enabled": false
+  },
+  "marketing_attributions": null,
+  "metadata": {},
+  "mode": "payment",
+  "origin_context": null,
+  "payment_intent": null,
+  "payment_link": null,
+  "payment_method_collection": "if_required",
+  "payment_method_configuration_details": {
+    "id": "pmc_1UQQeHPw1yBtIj9pfmI9mOoG",
+    "parent": null
+  },
+  "payment_method_options": {
+    "card": {
+      "request_three_d_secure": "automatic"
+    }
+  },
+  "payment_method_types": [
+    "card",
+    "bancontact",
+    "eps",
+    "klarna",
+    "link",
+    "mb_way",
+    "amazon_pay",
+    "satispay"
+  ],
+  "payment_status": "unpaid",
+  "permissions": null,
+  "phone_number_collection": {
+    "enabled": false
+  },
+  "recovered_from": null,
+  "saved_payment_method_options": null,
+  "setup_intent": null,
+  "shipping_address_collection": null,
+  "shipping_cost": null,
+  "shipping_options": [],
+  "status": "open",
+  "submit_type": null,
+  "subscription": null,
+  "success_url": "https://shop.example.com/payment/success",
+  "total_details": {
+    "amount_discount": 0,
+    "amount_shipping": 0,
+    "amount_tax": 0
+  },
+  "ui_mode": "hosted_page",
+  "url": "https://checkout.stripe.com/g/pay/cs_test_b0oddZzY88zCQ4oUxeW9RgressamuBAUzz8uj5jT5UUIOb7DURUPc4qyQn#fidnandhYHdWcXxpYCc%2FJ2FgY2RwaXEnKSdicyc%2FNiknZHVsTmB8Jz8ndW5acWB2cVowNFBUVGFpVXI0fEdxTG88dV19QEpvSkRdZ383bkNwfFxoMlFWTVxSQHRINV9LdjJdNVFzZ31WU109QUdKZmxqcFVcYl1NNnZWbmo0R2tHZEI8TVVyfD13bTU1cExRakNQMWMnKSdjd2poVmB3c2B3Jz9xd3BgKSdnZGZuYndqcGthRmppancnPycmY2NjY2NjJyknaWR8anBxUXx1YCc%2FJ2hwaXFsWmxxYGgneCUl",
+  "wallet_options": null
+},[Server:"nginx", Date:"Mon, 28 Dec 2026 08:47:39 GMT", Content-Type:"application/json", Content-Length:"3312", Connection:"keep-alive", Access-Control-Allow-Credentials:"true", Access-Control-Allow-Methods:"GET, HEAD, PUT, PATCH, POST, DELETE", Access-Control-Allow-Origin:"*", Access-Control-Expose-Headers:"Request-Id, Stripe-Manage-Version, Stripe-Should-Retry, X-Stripe-External-Auth-Required, X-Stripe-Privileged-Session-Required", Access-Control-Max-Age:"300", Cache-Control:"no-cache, no-store", Content-Security-Policy:"base-uri 'none'; connect-src https://r.stripe.com; default-src 'none'; form-action 'none'; frame-ancestors 'none'; img-src 'self'; script-src 'self' 'report-sample'; style-src 'self'; worker-src 'none'; upgrade-insecure-requests; report-uri https://q.stripe.com/csp-violation?q=X6IRT4m8RtHr1KaA0GUfV6GiTTIHcnSgk4HNYC1L-QZIPRQzt4KEL9OhV4DVYj55adIZimCD18Hs4St9; report-to csp", Idempotency-Key:"ad761d91-a0b4-49ce-9f61-c89180273150", Original-Request:"req_d0lqnv2nwa6jpq", Report-To:"{"group":"csp","max_age":8640,"endpoints":[{"url":"https://q.stripe.com/csp-report-v2?q=X6IRT4m8RtHr1KaA0GUfV6GiTTIHcnSgk4HNYC1L-QZIPRQzt4KEL9OhV4DVYj55adIZimCD18Hs4St9&t=1"}],"include_subdomains":true}", Reporting-Endpoints:"csp="https://q.stripe.com/csp-report-v2?q=X6IRT4m8RtHr1KaA0GUfV6GiTTIHcnSgk4HNYC1L-QZIPRQzt4KEL9OhV4DVYj55adIZimCD18Hs4St9&t=1"", Request-Id:"req_d0lqnv2nwa6jpq", Stripe-Should-Retry:"false", Stripe-Version:"2026-10-28.endive", Vary:"Origin", X-Stripe-Priority-Routing-Enabled:"true", X-Stripe-Routing-Context-Priority-Tier:"api-testmode", X-Wc:"3c3", Strict-Transport-Security:"max-age=63072000; includeSubDomains; preload"]>
+[INFO ] 2026-12-28 14:17:48.378 [http-nio-8083-exec-1] [6b32222ae085e815973039a27d0af5fa] [973039a27d0af5fa] [stripe-provider-service] com.hulkhiretech.payments.service.impl.helper.CheckoutSessionHelper - CheckoutSessionHelper: Checkout session created successfully
+[INFO ] 2026-12-28 14:17:48.378 [http-nio-8083-exec-1] [6b32222ae085e815973039a27d0af5fa] [973039a27d0af5fa] [stripe-provider-service] com.hulkhiretech.payments.service.impl.helper.CheckoutSessionHelper - CheckoutSessionHelper: Response - {
+  "id": "cs_test_b0oddZzY88zCQ4oUxeW9RgressamuBAUzz8uj5jT5UUIOb7DURUPc4qyQn",
+  "object": "checkout.session",
+  "adaptive_pricing": {
+    "enabled": true
+  },
+  "after_expiration": null,
+  "allow_promotion_codes": null,
+  "allowed_payment_method_types": null,
+  "amount_subtotal": 5998,
+  "amount_total": 5998,
+  "automatic_tax": {
+    "address_collection_precision": null,
+    "enabled": false,
+    "liability": null,
+    "provider": null,
+    "status": null
+  },
+  "billing_address_collection": null,
+  "branding_settings": {
+    "background_color": "#ffffff",
+    "border_style": "rounded",
+    "button_color": "#0074d4",
+    "display_name": "New business sandbox",
+    "font_family": "default",
+    "icon": null,
+    "logo": null
+  },
+  "cancel_url": "https://shop.example.com/payment/cancel",
+  "client_reference_id": null,
+  "client_secret": null,
+  "collected_information": null,
+  "consent": null,
+  "consent_collection": null,
+  "created": 1798447659,
+  "currency": "eur",
+  "currency_conversion": null,
+  "custom_fields": [],
+  "custom_text": {
+    "after_submit": null,
+    "shipping_address": null,
+    "submit": null,
+    "terms_of_service_acceptance": null
+  },
+  "customer": null,
+  "customer_account": null,
+  "customer_creation": "if_required",
+  "customer_details": null,
+  "customer_email": null,
+  "discounts": [],
+  "expires_at": 1798534059,
+  "integration_identifier": null,
+  "invoice": null,
+  "invoice_creation": {
+    "enabled": false,
+    "invoice_data": {
+      "account_tax_ids": null,
+      "custom_fields": null,
+      "description": null,
+      "footer": null,
+      "issuer": null,
+      "metadata": {},
+      "rendering_options": null
+    }
+  },
+  "livemode": false,
+  "locale": null,
+  "managed_payments": {
+    "enabled": false
+  },
+  "marketing_attributions": null,
+  "metadata": {},
+  "mode": "payment",
+  "origin_context": null,
+  "payment_intent": null,
+  "payment_link": null,
+  "payment_method_collection": "if_required",
+  "payment_method_configuration_details": {
+    "id": "pmc_1UQQeHPw1yBtIj9pfmI9mOoG",
+    "parent": null
+  },
+  "payment_method_options": {
+    "card": {
+      "request_three_d_secure": "automatic"
+    }
+  },
+  "payment_method_types": [
+    "card",
+    "bancontact",
+    "eps",
+    "klarna",
+    "link",
+    "mb_way",
+    "amazon_pay",
+    "satispay"
+  ],
+  "payment_status": "unpaid",
+  "permissions": null,
+  "phone_number_collection": {
+    "enabled": false
+  },
+  "recovered_from": null,
+  "saved_payment_method_options": null,
+  "setup_intent": null,
+  "shipping_address_collection": null,
+  "shipping_cost": null,
+  "shipping_options": [],
+  "status": "open",
+  "submit_type": null,
+  "subscription": null,
+  "success_url": "https://shop.example.com/payment/success",
+  "total_details": {
+    "amount_discount": 0,
+    "amount_shipping": 0,
+    "amount_tax": 0
+  },
+  "ui_mode": "hosted_page",
+  "url": "https://checkout.stripe.com/g/pay/cs_test_b0oddZzY88zCQ4oUxeW9RgressamuBAUzz8uj5jT5UUIOb7DURUPc4qyQn#fidnandhYHdWcXxpYCc%2FJ2FgY2RwaXEnKSdicyc%2FNiknZHVsTmB8Jz8ndW5acWB2cVowNFBUVGFpVXI0fEdxTG88dV19QEpvSkRdZ383bkNwfFxoMlFWTVxSQHRINV9LdjJdNVFzZ31WU109QUdKZmxqcFVcYl1NNnZWbmo0R2tHZEI8TVVyfD13bTU1cExRakNQMWMnKSdjd2poVmB3c2B3Jz9xd3BgKSdnZGZuYndqcGthRmppancnPycmY2NjY2NjJyknaWR8anBxUXx1YCc%2FJ2hwaXFsWmxxYGgneCUl",
+  "wallet_options": null
+}
+[INFO ] 2026-12-28 14:17:48.382 [http-nio-8083-exec-1] [6b32222ae085e815973039a27d0af5fa] [973039a27d0af5fa] [stripe-provider-service] com.hulkhiretech.payments.service.impl.helper.CheckoutSessionHelper - CheckoutSessionHelper: Valid StripeCheckoutSession object created with id: cs_test_b0oddZzY88zCQ4oUxeW9RgressamuBAUzz8uj5jT5UUIOb7DURUPc4qyQn, url: https://checkout.stripe.com/g/pay/cs_test_b0oddZzY88zCQ4oUxeW9RgressamuBAUzz8uj5jT5UUIOb7DURUPc4qyQn#fidnandhYHdWcXxpYCc%2FJ2FgY2RwaXEnKSdicyc%2FNiknZHVsTmB8Jz8ndW5acWB2cVowNFBUVGFpVXI0fEdxTG88dV19QEpvSkRdZ383bkNwfFxoMlFWTVxSQHRINV9LdjJdNVFzZ31WU109QUdKZmxqcFVcYl1NNnZWbmo0R2tHZEI8TVVyfD13bTU1cExRakNQMWMnKSdjd2poVmB3c2B3Jz9xd3BgKSdnZGZuYndqcGthRmppancnPycmY2NjY2NjJyknaWR8anBxUXx1YCc%2FJ2hwaXFsWmxxYGgneCUl
+[INFO ] 2026-12-28 14:17:48.383 [http-nio-8083-exec-1] [6b32222ae085e815973039a27d0af5fa] [973039a27d0af5fa] [stripe-provider-service] com.hulkhiretech.payments.service.impl.CheckoutSessionServiceImpl - Processed Stripe response into checkout session: StripeCheckoutSession(id=cs_test_b0oddZzY88zCQ4oUxeW9RgressamuBAUzz8uj5jT5UUIOb7DURUPc4qyQn, url=https://checkout.stripe.com/g/pay/cs_test_b0oddZzY88zCQ4oUxeW9RgressamuBAUzz8uj5jT5UUIOb7DURUPc4qyQn#fidnandhYHdWcXxpYCc%2FJ2FgY2RwaXEnKSdicyc%2FNiknZHVsTmB8Jz8ndW5acWB2cVowNFBUVGFpVXI0fEdxTG88dV19QEpvSkRdZ383bkNwfFxoMlFWTVxSQHRINV9LdjJdNVFzZ31WU109QUdKZmxqcFVcYl1NNnZWbmo0R2tHZEI8TVVyfD13bTU1cExRakNQMWMnKSdjd2poVmB3c2B3Jz9xd3BgKSdnZGZuYndqcGthRmppancnPycmY2NjY2NjJyknaWR8anBxUXx1YCc%2FJ2hwaXFsWmxxYGgneCUl, uiMode=hosted_page, paymentStatus=unpaid)
+[INFO ] 2026-12-28 14:17:48.383 [http-nio-8083-exec-1] [6b32222ae085e815973039a27d0af5fa] [973039a27d0af5fa] [stripe-provider-service] com.hulkhiretech.payments.service.impl.CheckoutSessionServiceImpl - Returning checkout session response: CheckoutSessionRes(providerReference=cs_test_b0oddZzY88zCQ4oUxeW9RgressamuBAUzz8uj5jT5UUIOb7DURUPc4qyQn, hostedPageUrl=https://checkout.stripe.com/g/pay/cs_test_b0oddZzY88zCQ4oUxeW9RgressamuBAUzz8uj5jT5UUIOb7DURUPc4qyQn#fidnandhYHdWcXxpYCc%2FJ2FgY2RwaXEnKSdicyc%2FNiknZHVsTmB8Jz8ndW5acWB2cVowNFBUVGFpVXI0fEdxTG88dV19QEpvSkRdZ383bkNwfFxoMlFWTVxSQHRINV9LdjJdNVFzZ31WU109QUdKZmxqcFVcYl1NNnZWbmo0R2tHZEI8TVVyfD13bTU1cExRakNQMWMnKSdjd2poVmB3c2B3Jz9xd3BgKSdnZGZuYndqcGthRmppancnPycmY2NjY2NjJyknaWR8anBxUXx1YCc%2FJ2hwaXFsWmxxYGgneCUl)
+[INFO ] 2026-12-28 14:17:48.383 [http-nio-8083-exec-1] [6b32222ae085e815973039a27d0af5fa] [973039a27d0af5fa] [stripe-provider-service] com.hulkhiretech.payments.controller.CheckoutSessionController - Returning checkout session response: CheckoutSessionRes(providerReference=cs_test_b0oddZzY88zCQ4oUxeW9RgressamuBAUzz8uj5jT5UUIOb7DURUPc4qyQn, hostedPageUrl=https://checkout.stripe.com/g/pay/cs_test_b0oddZzY88zCQ4oUxeW9RgressamuBAUzz8uj5jT5UUIOb7DURUPc4qyQn#fidnandhYHdWcXxpYCc%2FJ2FgY2RwaXEnKSdicyc%2FNiknZHVsTmB8Jz8ndW5acWB2cVowNFBUVGFpVXI0fEdxTG88dV19QEpvSkRdZ383bkNwfFxoMlFWTVxSQHRINV9LdjJdNVFzZ31WU109QUdKZmxqcFVcYl1NNnZWbmo0R2tHZEI8TVVyfD13bTU1cExRakNQMWMnKSdjd2poVmB3c2B3Jz9xd3BgKSdnZGZuYndqcGthRmppancnPycmY2NjY2NjJyknaWR8anBxUXx1YCc%2FJ2hwaXFsWmxxYGgneCUl)
