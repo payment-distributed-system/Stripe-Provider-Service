@@ -1,0 +1,3 @@
+[INFO ] 2026-12-29 18:54:59.123 [main] [] [] [stripe-provider-service] com.hulkhiretech.payments.StripeProviderServiceApplicationTests - Starting StripeProviderServiceApplicationTests using Java 24.0.1 with PID 13232 (started by mskar in E:\payment-integration-system\repo\stripe-provider-service)
+[DEBUG] 2026-12-29 18:54:59.127 [main] [] [] [stripe-provider-service] com.hulkhiretech.payments.StripeProviderServiceApplicationTests - Running with Spring Boot v3.4.2, Spring v6.2.2
+[INFO ] 2026-12-29 18:54:59.128 [main] [] [] [stripe-provider-service] com.hulkhiretech.payments.StripeProviderServiceApplicationTests - The following 1 profile is active: "local"
