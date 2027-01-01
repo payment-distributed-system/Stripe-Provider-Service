@@ -27,7 +27,7 @@ public class StripeWebhookServiceImpl implements StripeWebhookService {
     @Value("${stripe.api.key}")
     private String stripeApiKey;
 
-    @Value("${stripe.webhook.stripe.secret}")
+    @Value("${stripe.webhook.secret}")
     private String endpointSecret;
 
     @Override
